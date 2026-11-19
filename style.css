@@ -1094,3 +1094,89 @@ a:hover { color: var(--gold-bright); }
     min-height: 52px;
   }
 }
+
+
+/* ============================================
+   GUTSCHEINE (19.11)
+   ============================================ */
+.vouchers {
+  padding: clamp(5rem, 10vw, 9rem) 0;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+.vouchers .section-head { margin-inline: auto; }
+.voucher-lead { max-width: 52ch; margin: 1.5rem auto 0; color: var(--cream-soft); }
+.voucher-row {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: clamp(0.75rem, 2.5vw, 2rem);
+  margin: clamp(3rem, 6vw, 4.5rem) auto 0;
+  padding: 0;
+  max-width: 980px;
+}
+.voucher {
+  flex: 1 1 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: clamp(2rem, 4vw, 3rem) 1rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background:
+    radial-gradient(circle at 0 50%, var(--bg) 9px, transparent 10px),
+    radial-gradient(circle at 100% 50%, var(--bg) 9px, transparent 10px),
+    var(--bg-soft);
+  transition: translate 0.5s var(--ease-out), border-color 0.5s var(--ease-out), opacity 1s var(--ease-out), transform 1s var(--ease-out);
+}
+.voucher:hover { translate: 0 -4px; border-color: rgba(197, 165, 114, 0.45); }
+.voucher-amt {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 6vw, 4rem);
+  line-height: 1;
+  color: var(--cream);
+}
+.voucher-name {
+  font-size: 0.72rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.voucher-hero {
+  border-color: var(--gold);
+  background:
+    radial-gradient(circle at 0 50%, var(--bg) 9px, transparent 10px),
+    radial-gradient(circle at 100% 50%, var(--bg) 9px, transparent 10px),
+    linear-gradient(160deg, rgba(197, 165, 114, 0.16), rgba(197, 165, 114, 0.04)), var(--bg-soft);
+  translate: 0 -10px;
+}
+.voucher-hero:hover { translate: 0 -14px; }
+.voucher-hero .voucher-amt { color: var(--gold-bright); }
+.voucher-hero .voucher-name { color: var(--gold); }
+.voucher-tag {
+  position: absolute;
+  top: -0.8rem;
+  left: 50%;
+  translate: -50% 0;
+  font-size: 0.66rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  background: var(--gold);
+  color: var(--bg);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+}
+.voucher-note { margin-top: 2.5rem; color: var(--muted); font-size: 0.95rem; }
+.voucher-cta { margin-top: 2rem; }
+@media (max-width: 640px) {
+  .voucher-row { flex-direction: column; max-width: 340px; gap: 1.6rem; }
+  .voucher-hero, .voucher-hero:hover { translate: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .voucher, .voucher:hover, .voucher-hero, .voucher-hero:hover { transition: none; translate: none; }
+}
