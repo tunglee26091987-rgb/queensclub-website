@@ -1180,3 +1180,18 @@ a:hover { color: var(--gold-bright); }
 @media (prefers-reduced-motion: reduce) {
   .voucher, .voucher:hover, .voucher-hero, .voucher-hero:hover { transition: none; translate: none; }
 }
+
+/* 07.12.2026 Neukunden-Angebot */
+.hero-offer {
+  display: inline-block;
+  margin: 0 auto 1.6rem;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  background: rgba(0,0,0,0.45);
+  color: var(--cream);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  max-width: 34rem;
+}
+.hero-offer strong { color: var(--gold); font-weight: 600; }
